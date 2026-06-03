@@ -1,0 +1,4 @@
+node_modules/
+backend/farmdirect.db
+backend/uploads/products/
+.env
